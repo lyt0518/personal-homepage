@@ -1,0 +1,83 @@
+body {
+    background-color: #f4f4f4;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+#main-title {
+    color: #007bff;
+    font-size: 36px;
+}
+.section-title {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 10px;
+}
+a:hover {
+    color: red;
+}
+/* 布局容器 */
+#wrapper {
+    width: 960px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    display: flex;
+    /* display:flex:注释掉 flex 布局 */
+}
+
+
+/* Float布局：主内容区左浮，侧边栏右浮
+#main-content {
+    flex: 2;
+    margin-right: 20px;
+}
+
+#sidebar {
+    flex:1;
+}
+*/
+
+/* 基础样式（可选，用于优化页面间距） */
+body {
+    background-color: #fff;
+    color: #333;
+    transition: background-color 0.3s, color 0.3s; /* 平滑过渡夜间模式 */
+}
+
+/* 夜间模式样式（按要求定义，适配所有区域） */
+body.dark-mode {
+    background-color: #333;
+    color: #f4f4f4;
+}
+
+/* 容器在夜间模式的样式 */
+body.dark-mode .container {
+    background-color: #444;
+    border-color: #555;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* 导航栏在夜间模式的样式（避免与背景融合） */
+body.dark-mode .navbar {
+    background-color: #222 !important;
+}
+
+/* 技能项和项目项在夜间模式的样式 */
+body.dark-mode .list-group-item {
+    background-color: #555;
+    color: #f4f4f4;
+    border-color: #666;
+}
+
+/* 输入框在夜间模式的样式 */
+body.dark-mode .form-control {
+    background-color: #555;
+    color: #f4f4f4;
+    border-color: #666;
+}
+body.dark-mode .form-control::placeholder {
+    color: #bbb;
+}
